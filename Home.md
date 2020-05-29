@@ -1,1 +1,1 @@
-Welcome to the AsenaUserBot wiki!
+![https://t.me/AsenaSupport](https://i.hizliresim.com/MH9vxi.jpg)
