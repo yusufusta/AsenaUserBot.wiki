@@ -1,1 +1,1 @@
-![https://t.me/AsenaSupport](https://i.hizliresim.com/MH9vxi.jpg)
+![](https://i.hizliresim.com/MH9vxi.jpg)
