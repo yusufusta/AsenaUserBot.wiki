@@ -21,8 +21,11 @@ Bu rehber size nasıl Heroku'ya bir Telegram userbotu host edip kullanacağını
 
 ## Botu Kurmaya Başlama:
 ### Linux ile String Session Almak
-String session'u Linux komut satırı üzerinden alabilirsiniz. Android cihazlarda bunu yapmak için Google Play Store'dan Termux adlı uygulamayı indirin ve aşağıda yazılı olan komutu kopyalayıp Termux komut satırına yapıştırın:
-> bash <(curl -L https://git.io/Jfc9U)
+String session'u Linux komut satırı üzerinden alabilirsiniz. Android cihazlarda bunu yapmak için Google Play Store'dan [Termux](https://play.google.com/store/apps/details?id=com.termux&hl=tr) adlı uygulamayı indirebilirsiniz. iOS cihazlarda bunu yapmak için App Store üzerinden [TestFlight](https://apps.apple.com/tr/app/testflight/id899247664) uygulamasını indirip bu bağlantı üzerinden [iSH](https://testflight.apple.com/join/97i7KM8O) adlı uygulamayı indirebilirsiniz. Gerekli işlemi yaptıktan sonra aşağıda verilmiş olan kodu terminal/[Termux](https://play.google.com/store/apps/details?id=com.termux&hl=tr)/[iSH](https://testflight.apple.com/join/97i7KM8O) komut satırına yapıştırın:
+
+Android Kullanıcılar için: `bash <(curl -L https://git.io/Jf2Sm)`
+
+iOS Kullanıcılar için: `apk update && apk add bash && apk add curl && curl -L -o asena.sh https://git.io/Jf27h && chmod +x asena.sh && bash asena.sh`
 
 Sırasıyla telefon numaranızı (**+905xxxxxxxxx şeklinde**), Telegram **API anahtarınızı**, **API hash**'inizi ve **Telegram'dan gelen doğrulama kodunu** girin. Size verilecek olan uzun, bir rakamla başlayıp **= ile biten string session değerini bir yere kopyalayın**.
 
