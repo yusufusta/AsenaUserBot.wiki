@@ -1,42 +1,61 @@
+
 # Asena UserBot Kurulum
 
-Bu rehber size nasıl Heroku'ya bir Telegram userbotu host edip kullanacağınızı anlatıyor.
+Bu rehber ile Telegram'da hesabınızı nasıl UserBot'a çevireceğiniz anlatılıyor.
 
-## İhtiyacınız Olan Şeyler:
-* [Bir Heroku hesabı](https://signup.heroku.com/login)
-* Telegram'dan alınmış olan API_HASH ve API_KEY
+## [](https://github.com/Quiec/AsenaUserBot/wiki/Kurulum#%C4%B0htiyac%C4%B1n%C4%B1z-olan-%C5%9Eeyler)İhtiyacınız Olan Şeyler:
 
+-   [Bir Heroku hesabı](https://signup.heroku.com/login)
+-   Telegram'dan alınmış olan API_HASH ve API_KEY(My.telegram.org)'a giriş yapmanıza artık gerek kalmadı,direkt olarak Termux'tan alabilirsiniz. Aşağıda bunu açıkladık.
 
-## API Anahtarı ve Hash Alma:
+## [](https://github.com/Quiec/AsenaUserBot/wiki/Kurulum#api-anahtar%C4%B1-ve-hash-alma)API Anahtarı ve Hash Alma:
+
 > Zaten API anahtarınızı ve hash değerinizi aldıysanız burayı okumadan geçebilirsiniz.
 
-Öncelikle yukarıda verilen linklerden bir **GitHub** ve **Heroku** hesabı edinin. Zaten hesabınız varsa bunu yapmanıza gerek yok. Ardından **my.telegram.org** adresinden hesabınıza ait bir **API anahtarı** ve **API hash** değeri almanız gerekli. Bunları almak için izlemeniz gereken adımlar ise şunlar:
-* [my.telegram.org](my.telegram.org) adresine girin ve Telegram hesabınıza kayıtlı olan telefon numaranızı girin.
-* **Telegram üzerinden (SMS değil)** size gönderilen doğrulama kodunu girin.
-* **Sign In** butonuna tıklayarak giriş yapın.
-* En üstteki **API development tools** seçeneğine tıklayın.
-* **App title** ve **Short Name** kısmına istediğiniz herhangi bir ismi yazın, platform kısmından **Android**'i seçin ve **Create Application** butonuna tıklayın. (Diğer kısımları doldurmak zorunlu değil ama isterseniz doldurabilirsiniz.)
-* Karşınıza **App Configuration** şeklinde bir sayfa gelecek. Bu sayfanın en üstündeki iki değeri (**App api_id** ve **App_api_hash**) bir yere kopyalayın. Burada **app_id** bizim **API anahtarımız** (**API_KEY**), **api_hash** ise **API hash** değerimiz (**API_HASH**) oluyor.
+## Android kullanıcıları için:
+- Telefonunuza yüklediğiniz "**Termux**" uygulamasını açın.
+-  `bash <(curl -L https://t.ly/YLSf)` kodunu yapıştırın
+-  Ardından gelen yerde API anahtarı ve API hash değeri sizde zaten varsa 2 yazın.
+-  Eğer sizde bu 2 değer yoksa, 1 yazın Telefon numaranızı (+90xxxxxxxxxx) şeklinde yazın. Ve otomatik olarak 2 değeri alın.
+## iOS Kullanıcıları için:
+- Öncelikle,telefonunuza App Store'dan ([Testflight](https://apps.apple.com/tr/app/testflight/id899247664?l=tr)) uygulamasını indirin.
+Ardından [Buradan]([https://testflight.apple.com/join/97i7KM8O](https://testflight.apple.com/join/97i7KM8O)) iSH yazan uygulamaya Start Testing basın.
+- `apk update && apk add bash && apk add curl && curl -L -o asena.sh https://t.ly/UAxl && chmod +x asena.sh && bash asena.sh`
+kodunu yapıştırın.
+-  Ardından gelen yerde API anahtarı ve API hash değeri sizde zaten varsa 2 yazın.
+-  Eğer sizde bu 2 değer yoksa, 1 yazın Telefon numaranızı (+90xxxxxxxxxx) şeklinde yazın. Ve otomatik olarak 2 değeri alın.
+## Windows 10 Kullanıcıları için:
+- İlk önce [**Buradan**](https://www.microsoft.com/en-us/p/python-38/9mssztt1n39l?activetab=pivot:overviewtab) Pythonu indirin. 
+-   İndirme işlemi bittikten sonra CMD'yi açın ve aşağıda ki kodu yapıştırın.
+-  `python3.8 -m pip install telethon && curl -L https://t.ly/VOtc -o asena.py && python3.8 asena.py`
+-  Ardından gelen yerde API anahtarı ve API hash değeri sizde zaten varsa 2 yazın.
+-  Eğer sizde bu 2 değer yoksa, 1 yazın Telefon numaranızı (+90xxxxxxxxxx) şeklinde yazın. Ve otomatik olarak 2 değeri alın.
+## [](https://github.com/Quiec/AsenaUserBot/wiki/Kurulum#botu-kurmaya-ba%C5%9Flama)Botu Kurmaya Başlama:
 
 
-## Botu Kurmaya Başlama:
-### Linux ile String Session Almak
-Android Kullanıcılar için: `bash <(curl -L https://git.io/Jf2Sm)`
+## [](https://github.com/Quiec/AsenaUserBot/wiki/Kurulum#botu-herokuya-deploy-etme)Botu Heroku'ya Deploy Etme:
 
-## Botu Heroku'ya Deploy Etme:
-* [Asena botunun git reposuna](https://github.com/Quiec/AsenaUserBot) gidin ve mor renkli **Deploy to Heroku** butonuna tıklayın.
-* Uygulamanıza bir isim verin ve bir bölge seçin. (**Avrupa seçmenizi öneririm**.)
-* Aşağıdaki **API_KEY** ve **API_HASH** kutucuklarını doldurun.
-* **python3 GenerateStringSession.py** komutuyla elde ettiğimiz **String Session**'u da **STRING_SESSION** kutucuğuna yapıştırın.
-* Diğer kutucukları doldurmanız zorunlu değil, aşağıdaki mor renkli **Deploy App** butonuna basabilirsiniz.
-* İşlem bittiğinde ekrana gelen kutucuklardan **Manage App** yazana tıklayın ve **Resources** sekmesine girin.
-* **worker /bin/sh -c python3\ main.py** yazan kutunun en sağındaki kaleme tıklayarak onu açık hale getirin ve **Confirm**'e tıklayın.
-* Yukarıdaki **More** kutucuğundan **View Logs**'u seçin ve aşağıdaki mesaj gelene kadar bekleyin, gelmezse bu Telegram grubundan yardım alabilirsiniz.
+-   [Asena botunun git reposuna](https://github.com/Quiec/AsenaUserBot)  gidin ve mor renkli  **Deploy to Heroku**  butonuna tıklayın. Telefonda iseniz ve **Deploy to Heroku** butonu gözükmüyorsa, **3 Çizgi**'ye basıp **masaüstü versiyon**'da açın.
+-   Uygulamanıza bir isim verin ve bir bölge seçin. (**Türkiye numarası ise Avrupa, ABD Ülke kodlu numara ise United States seçmenizi öneririm**.)
+-   Aşağıdaki  **API_KEY**  ve  **API_HASH**  kutucuklarını doldurun.
+-   **python3 GenerateStringSession.py**  komutuyla elde ettiğimiz  **String Session**'u da  **STRING_SESSION**  kutucuğuna yapıştırın.
+-   **HEROKU_APP_NAME** kısmına uygulamanıza verdiğiniz isimin aynısını yazın. Aksi takdirde bot **güncellenmez!** 
+-  **HEROKU_API_KEY**'inizi almak için de [buraya](dashboard.heroku.com) basın, biraz aşağı indiğinizde ![](https://i.hizliresim.com/U5TBKe.png)
+böyle bir ekran ile karşılaşacaksınız, ilk olarak **Hide** olan yere basalım (**sizde Reveal**) ve bize verdiği **API Key**'i yerleştirelim. Eğer bu değeri **yanlış** girerseniz güncelleme **yapamazsınız!**
+-  daha sonra **Deploy App**  butonuna basabilirsiniz.
+-   İşlem bittiğinde ekrana gelen kutucuklardan  **Manage App**  yazana tıklayın ve  **Resources**  sekmesine girin.
+-   **worker /bin/sh -c python3\main.py**  yazan kutunun en sağındaki kaleme tıklayarak onu açık hale getirin ve  **Confirm**'e tıklayın.
+-   Yukarıdaki  **More**  kutucuğundan  **View Logs**'u seçin ve aşağıdaki mesaj gelene kadar bekleyin, gelmezse bu [Telegram](https://t.me/AsenaSupport) grubundan yardım alabilirsiniz.
+
 > Botunuz çalışıyor! Herhangi bir sohbete .alive yazarak test edebilirsiniz. Yardıma ihtiyacınız varsa, grubumuza gelin t.me/AsenaSupport
 
-* Şimdi herhangi bir Telegram sohbetinde **.alive** yazarak botun çalışıp çalışmadığını test edin. Mesajınız aşağıdakine benzer bir şeyse bravo, başardınız!
+-   Şimdi herhangi bir Telegram sohbetinde  **.alive**  yazarak botun çalışıp çalışmadığını test edin. Mesajınız aşağıdakine benzer bir şeyse bravo, başardınız!
 
-![](https://i.hizliresim.com/tEVh1V.png)
+![](https://i.hizliresim.com/kqfN5K.png)
+
+Orijinal kaynak: krypticin
+
+Çeviri: Mitux
 
 
-### Bu rehber, Kryptic'in hazırlamış olduğu bu rehberin erdemozdemir98 (mituX) tarafından çevrilmiş halidir. Lütfen rehberi çalmadan önce ona fikrini sorun :)
+Düzenleme: Erdme, Fusuf
