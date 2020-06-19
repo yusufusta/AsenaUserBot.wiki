@@ -53,9 +53,4 @@ böyle bir ekran ile karşılaşacaksınız, ilk olarak **Hide** olan yere basal
 
 ![](https://i.hizliresim.com/kqfN5K.png)
 
-Orijinal kaynak: krypticin
-
-Çeviri: Mitux
-
-
-Düzenleme: Erdme, Fusuf
+### @Erdme ve @Fusuf tarafından hazırlanmıştır.
