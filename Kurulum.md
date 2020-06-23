@@ -40,7 +40,7 @@ kodunu yapıştırın.
 -   Aşağıdaki  **API_KEY**  ve  **API_HASH**  kutucuklarını doldurun.
 -   **python3 GenerateStringSession.py**  komutuyla elde ettiğimiz  **String Session**'u da  **STRING_SESSION**  kutucuğuna yapıştırın.
 -   **HEROKU_APP_NAME** kısmına uygulamanıza verdiğiniz isimin aynısını yazın. Aksi takdirde bot **güncellenmez!** 
--  **HEROKU_API_KEY**'inizi almak için de [buraya](dashboard.heroku.com) basın, biraz aşağı indiğinizde ![](https://i.hizliresim.com/U5TBKe.png)
+-  **HEROKU_API_KEY**'inizi almak için de [buraya](https://dashboard.heroku.com) basın, biraz aşağı indiğinizde ![](https://i.hizliresim.com/U5TBKe.png)
 böyle bir ekran ile karşılaşacaksınız, ilk olarak **Hide** olan yere basalım (**sizde Reveal**) ve bize verdiği **API Key**'i yerleştirelim. Eğer bu değeri **yanlış** girerseniz güncelleme **yapamazsınız!**
 -  daha sonra **Deploy App**  butonuna basabilirsiniz.
 -   İşlem bittiğinde ekrana gelen kutucuklardan  **Manage App**  yazana tıklayın ve  **Resources**  sekmesine girin.
