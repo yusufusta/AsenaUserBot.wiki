@@ -13,7 +13,7 @@ Böyle bir ekran ile karşılaşacaksınız. Ben de **Hide** yazıyor fakat siz 
 ## [](https://github.com/Quiec/AsenaUserBot/wiki/Kurulum#android-kullan%C4%B1c%C4%B1lar%C4%B1-i%C3%A7in)Android kullanıcıları için:
 
 -   Telefonunuza  "**[Termux](https://play.google.com/store/apps/details?id=com.termux)**" uygulamasını yükleyin.
-- Daha sonra uygulama inince açılan yere `bash <(curl -L https://t.ly/vATX)`  kodunu yapıştırın.
+- Daha sonra uygulama inince açılan yere `bash <(curl -L https://kutt.it/88I5KA)`  kodunu yapıştırın.
 - Daha sonra gelen yerde **HEROKU_API_KEY**'imizi yazalım.
 -   Ardından gelen yerde 1 yazın, daha sonra size **API anahtarı** ve **API hash** verecek. Bunlarla pek işimiz yok.
 - Daha sonra otomatik olarak **STRING_SESSION**'umuzu da alacağız.
