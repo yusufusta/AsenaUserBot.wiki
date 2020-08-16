@@ -1,1 +1,1 @@
-## Düzeltilecek ##
+Güncelleme yapmak için herhangi bir sohbette `.update now` yazın.
